@@ -1,8 +1,8 @@
 # 事前準備
 ## パッケージ等インストール
-* Rstudioでrmarkdownパッケージをインストールする
-* PCにpandocをインストールする
-macでhomebrewが入っているならterminalで下記コマンド実行するとインストールされる
+* Rstudioでrmarkdownパッケージをインストールする  
+* PCにpandocをインストールする  
+macでhomebrewが入っているならterminalで下記コマンド実行するとインストールされる  
 brew install pandoc  
 
 ## インストール確認
